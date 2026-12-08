@@ -2,11 +2,11 @@
 
 ## Installazione su Linux AMD64
 
-Scarica il bundle `fx-kit-bundle_1.0.8_amd64.deb` dalla [release v1.0.8](https://github.com/somotechsrl/FX-Kit-downloads/releases/tag/v1.0.8).
+Scarica il bundle `fx-kit-bundle_1.0.9_amd64.deb` dalla [release v1.0.9](https://github.com/somotechsrl/FX-Kit-downloads/releases/tag/v1.0.9).
 Include il motore, la GUI desktop e il lanciatore Web. Dalla cartella del download esegui il comando seguente.
 
 ```bash
-sudo apt install ./fx-kit-bundle_1.0.8_amd64.deb
+sudo apt install ./fx-kit-bundle_1.0.9_amd64.deb
 ```
 
 Per altre versioni consulta le [release di FX-Kit](https://github.com/somotechsrl/FX-Kit-downloads/releases) e usa il nome del bundle scaricato.
