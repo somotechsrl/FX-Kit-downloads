@@ -1,5 +1,7 @@
 # FX-Kit · Download e documentazione
 
+![FX-Kit 1.0.9 con barra Chocolate a gruppi A B C D](docs/guida/immagini/panoramica.jpg)
+
 ## Installazione su Linux AMD64
 
 Scarica il bundle `fx-kit-bundle_1.0.9_amd64.deb` dalla [release v1.0.9](https://github.com/somotechsrl/FX-Kit-downloads/releases/tag/v1.0.9).
