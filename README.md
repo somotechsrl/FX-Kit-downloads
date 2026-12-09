@@ -4,18 +4,20 @@
 
 ## Installazione su Linux AMD64
 
-Scarica il bundle `fx-kit-bundle_1.0.20_amd64.deb` dalla [release v1.0.20](https://github.com/somotechsrl/FX-Kit-downloads/releases/tag/v1.0.20).
+Scarica il bundle `fx-kit-bundle_1.0.22_amd64.deb` dalla [release v1.0.22](https://github.com/somotechsrl/FX-Kit-downloads/releases/tag/v1.0.22).
 Include il motore, la GUI desktop e il lanciatore Web. Dalla cartella del download esegui il comando seguente.
 
 ```bash
 sha256sum -c SHA256SUMS
-sudo apt install ./fx-kit-bundle_1.0.20_amd64.deb
+sudo apt install ./fx-kit-bundle_1.0.22_amd64.deb
 ```
 
 Per altre versioni consulta le [release di FX-Kit](https://github.com/somotechsrl/FX-Kit-downloads/releases) e usa il nome del bundle scaricato.
 
-## Novità della versione 1.0.20
+## Novità della versione 1.0.22
 
+- Parametri raccolti in riquadri della stessa dimensione, con manopole del popup più compatte.
+- Menu a tendina e campi numerici allineati nei popup, anche con etichette su più righe.
 - Barra Chocolate sempre visibile e separata dall’area scorrevole.
 - Manopole audio più grandi e uniformi, con il solo indicatore C/L/R centrato nel Pan.
 - Griglia dei sei loop adattata alla larghezza della finestra.
